@@ -5,7 +5,7 @@ public static class Div2
     public static List<long> Generate(int n)
     {
         List<long> results = new List<long>();
-        long h = n / 3;
+        long h = n / 2;
         while (h>=1)
         {
             results.Add(h);
