@@ -4,6 +4,13 @@ public static class Div2
 {
     public static List<long> Generate(int n)
     {
-        throw new NotImplementedException();
+        List<long> results = new List<long>();
+        long h = n / 3;
+        while (h>=1)
+        {
+            results.Add(h);
+            h = h / k;
+        }
+        return results
     }
 }
