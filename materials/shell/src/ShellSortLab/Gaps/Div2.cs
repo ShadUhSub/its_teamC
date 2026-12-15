@@ -12,6 +12,6 @@ public static class Div2
             results.Add(h);
             h = h / k;
         }
-        return results
+        return results;
     }
 }
