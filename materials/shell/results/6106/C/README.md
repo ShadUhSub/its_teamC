@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36371706/README.md)
 # Сортировка Шелла
 
 **Команда C** — Дунилин, Еникеев, Кузнецов
